@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="text_primary">#2D3748</color>
+    <color name="text_secondary">#718096</color>
+    <color name="bg_main">#F8F9FA</color>
+    <color name="header_start">#B2EBF2</color>
+    <color name="header_end">#E1BEE7</color>
+    <color name="header_text">#2D3748</color>
+    <color name="header_text_sub">#4A5568</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#EAEFF5</color>
+    <color name="bg_dashboard_start">#E0F7FA</color>
+    <color name="bg_dashboard_end">#F3E5F5</color>
+    <color name="calc_icon_bg">#E0F7FA</color>
+    <color name="calc_icon_tint">#0097A7</color>
+    <color name="calc_action_text">#00838F</color>
+    <color name="profile_icon_bg">#F3E5F5</color>
+    <color name="profile_icon_tint">#8E24AA</color>
+    <color name="profile_action_text">#9C27B0</color>
+</resources>

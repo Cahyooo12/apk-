@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:clipToPadding="false"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="56dp"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Personal Information"
+            android:textColor="#333333"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="-0.02" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Manage your academic and personal details"
+            android:textColor="#7A7A7A"
+            android:textSize="13sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/formCardContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:cardElevation="16dp"
+            app:cardCornerRadius="28dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_gradient"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+            <TextView
+                style="@style/CustomFormLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FULL NAME" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilNama"
+                style="@style/CustomTextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"
+                app:startIconDrawable="@drawable/ic_person_outline"
+                app:startIconTint="#4A8895">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Alex Rivera"
+                    android:inputType="textPersonName"
+                    android:textColor="#333333"
+                    android:textColorHint="#999999"
+                    android:textSize="15sp"
+                    android:paddingVertical="16dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/CustomFormLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STUDENT ID / NIM" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilNim"
+                style="@style/CustomTextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"
+                app:startIconDrawable="@drawable/ic_badge"
+                app:startIconTint="#4A8895">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextNim"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="21903422"
+                    android:inputType="phone"
+                    android:textColor="#333333"
+                    android:textColorHint="#999999"
+                    android:textSize="15sp"
+                    android:paddingVertical="16dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/CustomFormLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AGE" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilUsia"
+                style="@style/CustomTextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="18dp"
+                app:startIconDrawable="@drawable/ic_calendar"
+                app:startIconTint="#4A8895">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextUsia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="21"
+                    android:inputType="number"
+                    android:textColor="#333333"
+                    android:textColorHint="#999999"
+                    android:textSize="15sp"
+                    android:paddingVertical="16dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                style="@style/CustomFormLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GPA / IPK" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilIpk"
+                style="@style/CustomTextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="28dp"
+                app:startIconDrawable="@drawable/ic_school"
+                app:startIconTint="#4A8895">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTextIpk"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="3.92"
+                    android:inputType="numberDecimal"
+                    android:textColor="#333333"
+                    android:textColorHint="#999999"
+                    android:textSize="15sp"
+                    android:paddingVertical="16dp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/buttonTampil"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp"
+                android:backgroundTint="#005C6E"
+                android:text="Save Information"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:cornerRadius="16dp"
+                app:icon="@drawable/ic_save"
+                app:iconPadding="12dp"
+                app:iconTint="#FFFFFF"
+                app:iconGravity="textEnd"
+                app:elevation="4dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>
